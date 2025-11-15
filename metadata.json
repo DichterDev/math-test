@@ -1,0 +1,5 @@
+{
+  "name": "Interactive Math Expression Editor",
+  "description": "An application that takes a mathematical expression as input, renders it with each element being clickable and editable. It supports numbers, variables, operators, parentheses, and exponents.",
+  "requestFramePermissions": []
+}
